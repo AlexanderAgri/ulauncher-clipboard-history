@@ -1,0 +1,20 @@
+{
+  "api_version": "3",
+  "authors": "AlexanderAgri",
+  "name": "Clipboard History",
+  "icon": "edit-paste",
+  "instructions": "Requiere CopyQ: sudo apt install copyq",
+  "triggers": {
+    "clipboard": {
+      "name": "Historial del portapapeles",
+      "description": "Busca textos, URLs, comandos, imágenes y archivos copiados",
+      "keyword": "c"
+    }
+  },
+  "preferences": {
+    "max_results": {"name": "Resultados visibles", "type": "number", "default_value": 10, "min": 1, "max": 50},
+    "max_items": {"name": "Límite del historial", "type": "number", "description": "Elementos que guarda CopyQ", "default_value": 200, "min": 10, "max": 2000},
+    "expire_hours": {"name": "Borrar después de (horas)", "type": "number", "description": "0 para no borrar por tiempo", "default_value": 24, "min": 0, "max": 8760},
+    "blocked_apps": {"name": "Apps excluidas", "type": "input", "description": "Separadas por coma; lo que copien no se guarda", "default_value": "1Password, Proton Pass"}
+  }
+}
